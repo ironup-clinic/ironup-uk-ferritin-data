@@ -1,0 +1,43 @@
+{
+  "title": "UK NHS Lab Ferritin Reference Ranges, Home Ferritin Blood Tests, and Private Iron Infusion Pricing Dataset",
+  "description": "Open, date-verified UK reference tables comparing adult female serum ferritin lower limits across NHS Trust pathology handbooks (11 to 41 ug/L) against NICE CKS and BSG 2021 guidance (<30 ug/L), alongside verified public UK home ferritin blood test and private iron infusion pricing. Compiled by IronUp Ltd (IronUp Clinic, Canary Wharf, London). Educational and research reference only, not medical advice.",
+  "upload_type": "dataset",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "IronUp Ltd"
+    }
+  ],
+  "keywords": [
+    "ferritin",
+    "iron deficiency",
+    "reference ranges",
+    "United Kingdom",
+    "women's health",
+    "NHS pathology",
+    "NICE guidelines",
+    "iron infusion pricing"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://ironupclinic.co.uk",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://ironupclinic.co.uk/nhs-lab-ferritin-reference-ranges-uk",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://ironupclinic.co.uk/home-ferritin-test-comparison-uk",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://ironupclinic.co.uk/iron-infusion-cost-uk",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

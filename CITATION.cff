@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it using the metadata from this file."
+type: dataset
+title: "UK NHS Lab Ferritin Reference Ranges, Home Ferritin Blood Tests, and Private Iron Infusion Pricing Dataset"
+version: "2026.12"
+date-released: "2026-12-20"
+authors:
+  - name: "IronUp Ltd"
+repository-code: "https://github.com/ironup-clinic/ironup-uk-ferritin-data"
+url: "https://ironupclinic.co.uk"
+license: CC-BY-4.0
+keywords:
+  - ferritin
+  - iron deficiency
+  - reference ranges
+  - United Kingdom
+  - women's health
