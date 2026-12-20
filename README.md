@@ -1,5 +1,7 @@
 # UK Ferritin Reference Ranges, Home Tests, and Private Iron Infusion Pricing Dataset
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25460458.svg)](https://doi.org/10.5281/zenodo.25460458)
+
 Open, date-verified public UK reference datasets compiled and maintained by **[IronUp Clinic](https://ironupclinic.co.uk)** (IronUp Ltd, Canary Wharf, London).
 
 **Not medical advice.** This dataset is for educational, journalistic, and research reference only. It does not constitute personal medical advice, diagnosis, or treatment recommendations. Any clinical treatment, including an iron infusion, is only given if clinically appropriate after a consultation with a qualified clinician.
@@ -83,6 +85,18 @@ Open, date-verified public UK reference datasets compiled and maintained by **[I
 - **Inflammation confounding:** Ferritin is an acute-phase reactant and can appear normal or elevated during infection or inflammation (elevated CRP) even when iron stores are depleted. Reference limits should always be interpreted alongside symptoms, full blood count, and inflammatory markers by a clinician.
 - **Pricing changes:** Private blood test and clinic prices, promotional offers, and package inclusions change over time. Always confirm current pricing directly via each provider's `source_url`.
 - **Clinic availability:** IronUp's Canary Wharf clinic is scheduled to open in early 2027 (register-interest stage as of December 2026); the home ferritin test is available online.
+
+## How to cite
+
+If you reference or reuse this dataset, please cite it using the Zenodo DOI below (also provided in [`CITATION.cff`](./CITATION.cff)):
+
+- **All versions (always resolves to latest):** https://doi.org/10.5281/zenodo.25460458
+- **Version `v2026.12` (December 2026):** https://doi.org/10.5281/zenodo.25460459
+- **Zenodo record:** https://zenodo.org/records/25460459
+
+Suggested plain-text citation:
+
+> IronUp Ltd (2026). *UK NHS Lab Ferritin Reference Ranges, Home Ferritin Blood Tests, and Private Iron Infusion Pricing Dataset* (Version 2026.12) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25460459
 
 ## Licence
 
