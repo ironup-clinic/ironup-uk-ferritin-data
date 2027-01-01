@@ -2,16 +2,16 @@ cff-version: 1.2.0
 message: "If you use this dataset, please cite it using the metadata from this file."
 type: dataset
 title: "UK NHS Lab Ferritin Reference Ranges, Home Ferritin Blood Tests, and Private Iron Infusion Pricing Dataset"
-version: "2026.12"
-date-released: "2026-12-20"
-doi: 10.5281/zenodo.25460459
+version: "2027.01"
+date-released: "2027-01-01"
+doi: 10.5281/zenodo.25460458
 identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25460458
+    description: "Concept DOI (all versions, always resolves to latest) on Zenodo"
   - type: doi
     value: 10.5281/zenodo.25460459
     description: "Version v2026.12 DOI on Zenodo"
-  - type: doi
-    value: 10.5281/zenodo.25460458
-    description: "Concept DOI (all versions) on Zenodo"
 authors:
   - name: "IronUp Ltd"
 repository-code: "https://github.com/ironup-clinic/ironup-uk-ferritin-data"

@@ -9,8 +9,8 @@ Open, date-verified public UK reference datasets compiled and maintained by **[I
 ## What this dataset covers
 
 1. **[`uk-nhs-lab-ferritin-ranges.csv`](./uk-nhs-lab-ferritin-ranges.csv)**
-   Published adult female (and adult male comparison) serum ferritin reference intervals across 9 publicly accessible UK NHS hospital pathology handbooks (printed adult female lower limits ranging from 11 to 41 ug/L), compared against NICE Clinical Knowledge Summaries (CKS) and British Society of Gastroenterology (BSG 2021) iron deficiency guidance (<30 ug/L).
-   Canonical guide: https://ironupclinic.co.uk/nhs-lab-ferritin-reference-ranges-uk
+   Published adult female (and adult male comparison) serum ferritin reference intervals across **18 publicly accessible UK NHS hospital pathology handbooks (17 NHS Trusts)**, spanning printed adult female lower limits from **10 to 41 ug/L** (13 of 18 labs print lower limits below NICE CKS and British Society of Gastroenterology 2021 iron deficiency guidance of `<30 ug/L`, and 8 of 18 print lower limits below WHO's `<15 ug/L` depleted cutoff).
+   Canonical guide & interactive lookup: https://ironupclinic.co.uk/nhs-lab-ferritin-reference-ranges-uk
 
 2. **[`uk-home-ferritin-tests.csv`](./uk-home-ferritin-tests.csv)**
    Publicly listed UK home finger-prick ferritin blood test kits (plus the free NHS GP venous blood test route), published prices in GBP, biomarkers included, whether C-reactive protein (CRP) is bundled, and laboratory/review notes.
@@ -22,7 +22,7 @@ Open, date-verified public UK reference datasets compiled and maintained by **[I
 
 ## How it was compiled and date range
 
-- **Verification window:** 14 December 2026 to 20 December 2026 (`2026-12-14` for private iron infusion pricing; `2026-12-20` for NHS lab ferritin reference intervals and UK home ferritin test pricing).
+- **Verification window:** `2026-12-14` to `2027-01-01` (`2027-01-01` for all 18 UK NHS lab ferritin reference intervals; `2026-12-28` for IronUp's £650 all-in Canary Wharf clinic pricing; `2026-12-14` for other private clinic listings; `2026-12-20` for UK home ferritin test pricing).
 - **Methodology:** Every figure was read directly from the relevant NHS Trust public pathology test directory or the UK provider's own public pricing page. No prices or reference limits were estimated or interpolated. Every single row contains a direct `source_url` and ISO-8601 `date_checked` timestamp.
 - **Zero personal or patient data:** This repository contains only publicly published reference ranges and publicly listed pricing. It contains no patient records, no personal identifiers, no names, no contact details, and no clinical notes.
 
@@ -30,6 +30,7 @@ Open, date-verified public UK reference datasets compiled and maintained by **[I
 
 - **NICE Clinical Knowledge Summaries (CKS): Anaemia - iron deficiency** (ferritin <30 ug/L clinical iron deficiency threshold): https://cks.nice.org.uk/topics/anaemia-iron-deficiency/
 - **British Society of Gastroenterology (BSG) guidelines for the management of iron deficiency anaemia in adults (Snook et al., Gut 2021)**: https://gut.bmj.com/content/70/11/2030
+- **WHO guideline on use of ferritin concentrations to assess iron status (2020)**: https://www.who.int/publications/i/item/9789240000124
 - **NHS: Blood tests**: https://www.nhs.uk/tests-and-treatments/blood-tests/
 - **NHS: Iron deficiency anaemia**: https://www.nhs.uk/conditions/iron-deficiency-anaemia/
 - Individual NHS Trust pathology handbooks and private provider pricing URLs are cited row by row in the `source_url` column of each CSV file.
@@ -58,7 +59,7 @@ Open, date-verified public UK reference datasets compiled and maintained by **[I
 | `provider` | string | UK provider name or NHS GP pathway |
 | `test_name` | string | Published test kit or pathway name |
 | `published_price_gbp` | number | Publicly listed price in GBP (0 for NHS GP) |
-| `pricing_note` | string | Promotional period, standard price note, or venous draw extras |
+| `pricing_note` | string | Standard price note or venous draw extras |
 | `sample_type` | string | Capillary finger-prick kit, walk-in clinic, or venous draw |
 | `includes_crp` | string | Whether C-reactive protein (CRP) is included in the panel |
 | `biomarkers_included` | string | Biomarkers listed on the provider page |
@@ -80,23 +81,23 @@ Open, date-verified public UK reference datasets compiled and maintained by **[I
 
 ## Known limitations
 
-- **Sample coverage:** `uk-nhs-lab-ferritin-ranges.csv` covers 9 UK NHS hospital pathology networks whose ferritin handbooks were publicly accessible online without an NHS intranet login on 20 December 2026. It is not an exhaustive census of all UK NHS Trusts.
+- **Sample coverage:** `uk-nhs-lab-ferritin-ranges.csv` covers 18 UK NHS hospital pathology directories (across 17 NHS Trusts) whose ferritin handbooks were publicly accessible online without an NHS intranet login on 1 January 2027. It is not an exhaustive census of all UK NHS Trusts.
 - **Assay variation:** Different laboratories use different immunoassay analysers (such as Abbott, Beckman Coulter, Roche, or Siemens), which contributes to differences in printed reference intervals.
 - **Inflammation confounding:** Ferritin is an acute-phase reactant and can appear normal or elevated during infection or inflammation (elevated CRP) even when iron stores are depleted. Reference limits should always be interpreted alongside symptoms, full blood count, and inflammatory markers by a clinician.
 - **Pricing changes:** Private blood test and clinic prices, promotional offers, and package inclusions change over time. Always confirm current pricing directly via each provider's `source_url`.
-- **Clinic availability:** IronUp's Canary Wharf clinic is scheduled to open in early 2027 (register-interest stage as of December 2026); the home ferritin test is available online.
+- **Clinic availability:** IronUp's Canary Wharf clinic (`Unit 7, 30 South Colonnade, inside UNTIL, London E14 5HX`) is open by appointment; home ferritin and CRP test kits ship within one working day.
 
 ## How to cite
 
-If you reference or reuse this dataset, please cite it using the Zenodo DOI below (also provided in [`CITATION.cff`](./CITATION.cff)):
+If you reference or reuse this dataset, please cite it using the Zenodo concept DOI below (also provided in [`CITATION.cff`](./CITATION.cff)):
 
 - **All versions (always resolves to latest):** https://doi.org/10.5281/zenodo.25460458
+- **Version `v2027.01` (January 2027):** Expanded to 18 NHS labs (17 Trusts, 10–41 ug/L) and synced IronUp clinic status/pricing (£650 all-in, open by appointment).
 - **Version `v2026.12` (December 2026):** https://doi.org/10.5281/zenodo.25460459
-- **Zenodo record:** https://zenodo.org/records/25460459
 
 Suggested plain-text citation:
 
-> IronUp Ltd (2026). *UK NHS Lab Ferritin Reference Ranges, Home Ferritin Blood Tests, and Private Iron Infusion Pricing Dataset* (Version 2026.12) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25460459
+> IronUp Ltd (2027). *UK NHS Lab Ferritin Reference Ranges, Home Ferritin Blood Tests, and Private Iron Infusion Pricing Dataset* (Version 2027.01) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25460458
 
 ## Licence
 

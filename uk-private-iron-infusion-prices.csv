@@ -1,6 +1,6 @@
 provider,location,published_price_gbp,price_type,inclusions_and_extras,source_url,date_checked
 "NHS hospital day unit","UK-wide",0,"Free if eligible","Requires GP or hospital referral and local eligibility criteria","https://www.nhs.uk/conditions/iron-deficiency-anaemia/","2026-12-14"
-"IronUp","Canary Wharf, London",500,"All-in","Opening early 2027 (register interest); doctor review, nurse visit, infusion if clinically appropriate after consultation, 30-min observation, 6-8 week follow-up test","https://ironupclinic.co.uk/iron-infusion","2026-12-14"
+"IronUp","Canary Wharf, London",650,"All-in","By appointment; nurse consultation, doctor review, infusion if clinically appropriate after consultation, 30-min observation","https://ironupclinic.co.uk/iron-infusion","2026-12-28"
 "London Iron Infusion Clinic","London",675,"Package","Includes consultation, iron panel, infusion and 6-week follow-up test","https://londonironinfusionclinic.co.uk/pricing/","2026-12-14"
 "The Iron Infusion Centre","London",670,"Typical total","£150 consultation + £520 infusion; optional £150 review","https://ironinfusion.co.uk/pricing/","2026-12-14"
 "The Iron Clinic","London",790,"Standard 1,000 mg","Consultation + 1,000 mg infusion; 1,500 mg £990; blood tests extra","https://www.theironclinic.com/pricing/pricing-self-pay/","2026-12-14"
